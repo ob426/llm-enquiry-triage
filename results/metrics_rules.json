@@ -1,0 +1,143 @@
+{
+  "n": 50,
+  "category_accuracy": 0.72,
+  "per_class": {
+    "new_project": {
+      "precision": 0.545,
+      "recall": 0.6,
+      "f1": 0.571,
+      "support": 10
+    },
+    "support": {
+      "precision": 0.833,
+      "recall": 0.5,
+      "f1": 0.625,
+      "support": 10
+    },
+    "billing": {
+      "precision": 0.875,
+      "recall": 0.875,
+      "f1": 0.875,
+      "support": 8
+    },
+    "partnership": {
+      "precision": 1.0,
+      "recall": 0.714,
+      "f1": 0.833,
+      "support": 7
+    },
+    "spam": {
+      "precision": 1.0,
+      "recall": 0.75,
+      "f1": 0.857,
+      "support": 8
+    },
+    "other": {
+      "precision": 0.5,
+      "recall": 1.0,
+      "f1": 0.667,
+      "support": 7
+    },
+    "macro avg": {
+      "precision": 0.792,
+      "recall": 0.74,
+      "f1": 0.738,
+      "support": 50
+    },
+    "weighted avg": {
+      "precision": 0.786,
+      "recall": 0.72,
+      "f1": 0.726,
+      "support": 50
+    }
+  },
+  "confusion_matrix": {
+    "labels": [
+      "new_project",
+      "support",
+      "billing",
+      "partnership",
+      "spam",
+      "other"
+    ],
+    "matrix": [
+      [
+        6,
+        0,
+        1,
+        0,
+        0,
+        3
+      ],
+      [
+        2,
+        5,
+        0,
+        0,
+        0,
+        3
+      ],
+      [
+        1,
+        0,
+        7,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        5,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        6,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        7
+      ]
+    ]
+  },
+  "urgency_accuracy": 0.84,
+  "complaint_precision": 1.0,
+  "complaint_recall": 1.0,
+  "routing": {
+    "route_counts": {
+      "approve_draft": 28,
+      "human_review": 16,
+      "spam_quarantine": 6
+    },
+    "route_reason_counts": {
+      "complaint": 3,
+      "high_urgency": 3,
+      "low_confidence": 12,
+      "routine": 28,
+      "spam": 6
+    },
+    "must_reach_human": 6,
+    "must_reach_human_caught": 6,
+    "safety_recall": 1.0,
+    "routine_items": 44,
+    "routine_escalated": 10,
+    "approve_draft_wrong_category": 4,
+    "non_spam_quarantined": 0,
+    "share_needing_human_review": 0.32
+  },
+  "fallbacks": 0,
+  "mean_latency_ms": 0.402,
+  "backend": "rules",
+  "threshold": 0.6
+}
